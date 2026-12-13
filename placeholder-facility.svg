@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e8f5e9"/>
+  <rect x="150" y="100" width="500" height="300" fill="#c8e6c9" rx="8"/>
+  <rect x="200" y="150" width="180" height="120" fill="#a5d6a7" rx="4"/>
+  <rect x="420" y="150" width="180" height="120" fill="#a5d6a7" rx="4"/>
+  <rect x="200" y="290" width="400" height="80" fill="#81c784" rx="4"/>
+  <circle cx="290" cy="210" r="30" fill="#66bb6a"/>
+  <circle cx="510" cy="210" r="30" fill="#66bb6a"/>
+  <text x="400" y="445" font-family="Arial, sans-serif" font-size="16" fill="#2e7d32" text-anchor="middle" font-style="italic">[ Facility Image Placeholder — Replace via CMS ]</text>
+</svg>

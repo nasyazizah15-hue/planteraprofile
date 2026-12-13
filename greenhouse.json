@@ -1,0 +1,141 @@
+{
+  "_comment": "PLANTERA HOUSE — Greenhouse Content. Dapat diedit melalui file ini atau Panel Admin CMS.",
+  "overview": {
+    "title": "Our Greenhouse",
+    "intro": "Greenhouse Plantera House menjadi lingkungan untuk kegiatan budidaya tanaman dan pengembangan sistem pendukungnya. Halaman ini memperkenalkan gambaran greenhouse, fasilitas, sistem hidroponik, dan kondisi lingkungan berdasarkan informasi aktual.",
+    "mainPhoto": "images/hero-greenhouse.jpg",
+    "photos": [
+      { "src": "images/hero-greenhouse.jpg", "caption": "Tampak luar greenhouse Plantera House" },
+      { "src": "images/hydroponic-system.jpg", "caption": "Tampak dalam area budidaya dan jalur hidroponik" },
+      { "src": "images/innovation-after.jpg", "caption": "Struktur atap galvanis dan ventilasi puncak" }
+    ],
+    "location": "Jawa Barat, Indonesia (Area Budidaya Plantera House)",
+    "type": "Greenhouse Rangka Galvanis Atap Polikarbonat/UV & Insect Net",
+    "dimensions": "± 400 m² (Zona Budidaya & Utilitas)",
+    "purpose": "Mendukung budidaya tanaman hortikultura secara bersih dan terkendali serta menjadi ruang pengembangan inovasi infrastruktur pertanian.",
+    "constructionYear": "Dibangun 2022 · Direkonstruksi 2024",
+    "description": "Greenhouse Plantera House dirancang sebagai lingkungan budidaya terlindung yang memisahkan tanaman dari paparan hujan berlebih dan serangan hama langsung. Dengan tata letak zona tanam, instalasi air, serta panel pengendali yang terorganisir, aktivitas pemeliharaan tanaman dan pengujian perbaikan sistem dapat berlangsung secara konsisten sepanjang tahun.",
+    "characteristics": [
+      "Struktur rangka baja galvanis tahan karat dengan atap pelindung UV transparan",
+      "Dinding sekeliling dilengkapi jaring serangga (insect screen) untuk perlindungan hama",
+      "Sistem ventilasi atap dan sirkulasi udara silang guna mengurangi akumulasi panas",
+      "Pemisahan jelas antara zona budidaya, instalasi tandon nutrisi, dan area persiapan"
+    ]
+  },
+  "facilities": [
+    {
+      "id": 1,
+      "slug": "zona-budidaya-hidroponik",
+      "published": true,
+      "status": "AKTIF",
+      "category": "Area Budidaya",
+      "name": "Zona Budidaya Hidroponik & Meja Tanam",
+      "locationInGreenhouse": "Area Utama Bagian Tengah Greenhouse",
+      "photo": "images/hydroponic-system.jpg",
+      "shortDescription": "Area utama tempat penempatan instalasi meja tanam hidroponik dan bedeng budidaya sayuran daun serta herbal.",
+      "functionDetail": "Menjadi pusat pertumbuhan tanaman dari fase pindah tanam hingga masa panen dalam lingkungan yang bersih dan tertata.",
+      "usageDetail": "Meja tanam disusun sejajar dengan jalur akses selebar 1 meter agar memudahkan inspeksi harian, penyulaman, serta pembersihan saluran.",
+      "detailedDescription": "Zona budidaya merupakan bagian terbesar dari greenhouse Plantera House. Meja tanam ditinggikan dari permukaan lantai untuk menjaga kebersihan akar, meminimalkan risiko kontaminasi tanah, dan mempermudah ergonomi kerja tim budidaya. Penataan arah meja mempertimbangkan pencahayaan merata dari atap UV."
+    },
+    {
+      "id": 2,
+      "slug": "instalasi-tandon-nutrisi",
+      "published": true,
+      "status": "AKTIF",
+      "category": "Instalasi Air & Nutrisi",
+      "name": "Stasiun Tandon Air & Pencampuran Nutrisi",
+      "locationInGreenhouse": "Sisi Barat Zona Utilitas",
+      "photo": "images/facility-control.jpg",
+      "shortDescription": "Unit penyimpanan air baku, pencampuran larutan nutrisi, dan distribusi aliran ke seluruh jalur tanam.",
+      "functionDetail": "Menyediakan pasokan air bersih dan larutan nutrisi terukur yang disirkulasikan secara berkala ke jalur hidroponik.",
+      "usageDetail": "Air baku disaring melalui filter sedimen sebelum masuk ke tandon nutrisi. Tim mengecek nilai EC/PPM dan pH secara rutin sebelum pompa mengalirkan larutan ke meja tanam.",
+      "detailedDescription": "Stasiun ini terdiri dari tandon air tertutup untuk mencegah pertumbuhan lumut, pompa sirkulasi, saringan partikel halus, dan jalur pipa manifold pembagi. Penempatan di area teduh membantu menjaga suhu larutan nutrisi tetap stabil."
+    },
+    {
+      "id": 3,
+      "slug": "panel-kontrol-monitoring",
+      "published": true,
+      "status": "AKTIF",
+      "category": "Panel Kontrol",
+      "name": "Panel Kontrol Irigasi & Pemantauan Lingkungan",
+      "locationInGreenhouse": "Ruang Utilitas Pintu Masuk",
+      "photo": "images/innovation-after.jpg",
+      "shortDescription": "Pusat pengaturan jadwal pompa irigasi, bukaan ventilasi atap, serta pembacaan sensor kondisi ruang.",
+      "functionDetail": "Mengatur waktu nyala-mati pompa nutrisi, sistem ventilasi atap, dan menampilkan indikator suhu serta kelembapan ruang.",
+      "usageDetail": "Operator memeriksa panel setiap pagi dan sore, menyesuaikan jadwal irigasi serta ventilasi sesuai fase pertumbuhan tanaman dan kondisi cuaca luar.",
+      "detailedDescription": "Panel kontrol mengintegrasikan timer otomatis untuk pompa distribusi dan aktuator ventilasi atap dengan pengaman kelistrikan area lembap. Keberadaan panel terpusat memudahkan pemeliharaan sekaligus menjaga keamanan operasional harian di dalam greenhouse."
+    },
+    {
+      "id": 4,
+      "slug": "area-persiapan-penyimpanan",
+      "published": true,
+      "status": "DALAM PENGEMBANGAN",
+      "category": "Area Penyimpanan & Persiapan",
+      "name": "Area Penyemaian & Penyimpanan Peralatan",
+      "locationInGreenhouse": "Sisi Timur Dekat Zona Akses",
+      "photo": "images/hero-greenhouse.jpg",
+      "shortDescription": "Ruang khusus untuk penyemaian benih awal, penyimpanan media tanam, serta perlengkapan perawatan harian.",
+      "functionDetail": "Menjaga bahan baku semai (rockwool, benih, tray) tetap kering dan higienis sebelum dipindahkan ke jalur hidroponik utama.",
+      "usageDetail": "Bibit disemai di rak khusus berpeneduh selama 10–14 hari hingga perakaran kuat sebelum pindah tanam ke zona budidaya.",
+      "detailedDescription": "Area ini sedang dalam penyempurnaan penataan rak penyimpanan tertutup dan meja kerja penyemaian agar alur kerja dari benih hingga pindah tanam semakin ringkas dan higienis."
+    }
+  ],
+  "hydroponicSystem": {
+    "title": "Hydroponic System",
+    "systemType": "NFT (Nutrient Film Technique) Sirkulasi Tertutup",
+    "waterSource": "Air baku bersih yang melalui proses filtrasi sedimen sebelum ditampung di tandon utama",
+    "nutrientManagement": "Larutan nutrisi AB Mix yang diracik dan dikontrol konsentrasinya sesuai kebutuhan tiap fase tanaman",
+    "mainComponents": "Gully/pipa tanam food-grade, tandon nutrisi tertutup, pompa sirkulasi, filter sedimen, serta jaringan pipa distribusi",
+    "supportedPlants": "Selada Hijau (Romaine & Butterhead), Sweet Basil, dan Sayuran Daun Hidroponik",
+    "overview": "Plantera House menggunakan sistem hidroponik NFT (Nutrient Film Technique) untuk mendukung budidaya sayuran daun dan tanaman herbal yang bersih dan terukur. Dalam sistem ini, larutan air dan nutrisi dialirkan tipis secara kontinu melalui kemiringan gully menuju akar tanaman, lalu kembali ke tandon penampungan untuk disirkulasikan ulang.",
+    "howItSupports": "Sistem dipilih karena mampu menghemat penggunaan air secara signifikan dibandingkan penanaman konvensional di tanah terbuka, menjaga kebersihan hasil panen, serta memudahkan penyesuaian nutrisi secara tepat. Operasionalnya didukung oleh pompa sirkulasi berjadwal, penyaring air ganda, manifold pembagi tekanan, dan tandon tertutup guna menjaga kestabilan larutan.",
+    "benefits": [
+      "Sirkulasi air dan nutrisi tertutup mengurangi pemborosan air harian",
+      "Area perakaran bersih dan terhindar dari gulma maupun patogen tular tanah",
+      "Pertumbuhan tanaman lebih seragam karena distribusi nutrisi merata di setiap jalur",
+      "Mempermudah pemeliharaan harian, pembersihan saluran, dan panen"
+    ],
+    "photos": [
+      { "src": "images/hydroponic-system.jpg", "caption": "Jalur tanam hidroponik NFT di Plantera House" },
+      { "src": "images/facility-control.jpg", "caption": "Unit tandon nutrisi, manifold, dan kontrol aliran air" }
+    ]
+  },
+  "conditions": [
+    {
+      "id": 1,
+      "parameter": "Suhu Lingkungan (Temperature)",
+      "value": "24°C – 30°C (Rentang Pemantauan Operasional)",
+      "measurementTime": "Pemantauan rutin pagi, siang, dan sore hari",
+      "toolSource": "Thermo-hygrometer digital di zona tengah greenhouse",
+      "managementNote": "Dikelola melalui bukaan ventilasi atap, sirkulasi udara silang, dan penggunaan jaring peneduh saat intensitas matahari siang tinggi.",
+      "icon": "🌡️"
+    },
+    {
+      "id": 2,
+      "parameter": "Kelembapan Udara (Humidity)",
+      "value": "60% – 75% RH",
+      "measurementTime": "Pemantauan bersamaan dengan suhu ruangan setiap hari",
+      "toolSource": "Sensor kelembapan digital ruang budidaya",
+      "managementNote": "Sirkulasi udara dijaga agar kelembapan tidak mengendap berlebihan pada malam atau musim hujan untuk menekan risiko jamur daun.",
+      "icon": "💧"
+    },
+    {
+      "id": 3,
+      "parameter": "Intensitas Cahaya & Naungan",
+      "value": "Atap UV + Shading Net 55%",
+      "measurementTime": "Penyesuaian mekanis sesuai kondisi cuaca musiman",
+      "toolSource": "Inspeksi visual dan lapisan peneduh atap",
+      "managementNote": "Atap polikarbonat/UV meneruskan cahaya fotosintesis secara optimal sekaligus menyaring radiasi berlebih dan melindungi tanaman dari terpaan hujan langsung.",
+      "icon": "☀️"
+    },
+    {
+      "id": 4,
+      "parameter": "Sirkulasi & Perlindungan Hama",
+      "value": "Ventilasi Atap + Insect Net Rapat",
+      "measurementTime": "Kontrol struktur berkelanjutan sepanjang siklus tanam",
+      "toolSource": "Pemeriksaan fisik jaring keliling dan panel ventilasi",
+      "managementNote": "Kombinasi insect screen pada dinding samping dan ventilasi atas memastikan pertukaran udara tetap lancar sekaligus menghalau serangga pengganggu.",
+      "icon": "🌬️"
+    }
+  ]
+}

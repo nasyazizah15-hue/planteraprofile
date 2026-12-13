@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e8f5e9"/>
+  <rect x="100" y="80" width="600" height="320" fill="#c8e6c9" rx="4"/>
+  <polygon points="100,80 400,20 700,80" fill="#a5d6a7"/>
+  <rect x="150" y="200" width="80" height="120" fill="#66bb6a"/>
+  <rect x="260" y="180" width="80" height="140" fill="#66bb6a"/>
+  <rect x="370" y="210" width="80" height="110" fill="#66bb6a"/>
+  <rect x="480" y="190" width="80" height="130" fill="#66bb6a"/>
+  <rect x="590" y="220" width="80" height="100" fill="#66bb6a"/>
+  <rect x="100" y="380" width="600" height="20" fill="#81c784"/>
+  <text x="400" y="460" font-family="Arial, sans-serif" font-size="16" fill="#2e7d32" text-anchor="middle" font-style="italic">[ Greenhouse Image Placeholder — Replace via CMS ]</text>
+</svg>

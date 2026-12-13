@@ -1,0 +1,77 @@
+{
+  "_comment": "PLANTERA HOUSE — Plants Content. Dapat ditambah, diedit, atau dihapus melalui CMS atau file JSON ini.",
+  "plants": [
+    {
+      "id": 1,
+      "slug": "selada-hijau-romaine-butterhead",
+      "published": true,
+      "name": "Selada Hijau (Romaine & Butterhead)",
+      "scientificName": "Lactuca sativa",
+      "shortDescription": "Sayuran daun bertekstur renyah dan segar yang dibudidayakan secara bersih pada saluran hidroponik NFT Plantera House.",
+      "mainPhoto": "images/plant-lettuce.jpg",
+      "additionalPhotos": [
+        { "src": "images/plant-lettuce.jpg", "caption": "Pertumbuhan selada Romaine dan Butterhead pada jalur hidroponik" },
+        { "src": "images/hydroponic-system.jpg", "caption": "Sistem saluran NFT tempat budidaya selada" }
+      ],
+      "description": "Selada hijau varietas Romaine dan Butterhead merupakan tanaman daun utama yang dibudidayakan di Plantera House. Tumbuh di dalam lingkungan greenhouse yang terlindung dari hujan deras dan serangga, daun selada berkembang bersih dengan warna hijau segar dan tekstur renyah.",
+      "growingInformation": "Sistem / Metode Budidaya: Hidroponik NFT (Nutrient Film Technique) sirkulasi tertutup.\nMedia Tanam: Rockwool pada tahap semai sebelum dipindahkan ke netpot saluran NFT.\nKebutuhan Lingkungan: Pencahayaan merata dengan sirkulasi udara baik agar daun tidak mengalami tip-burn.\nKarakteristik Pertumbuhan: Membentuk roset daun bertahap dengan perakaran putih bersih di dalam aliran tipis larutan nutrisi.\nCatatan Perawatan: Pengecekan kestabilan aliran nutrisi, kebersihan gully, serta kontrol hama preventif melalui insect net.",
+      "environmentalRequirements": {
+        "temperature": "Area budidaya sejuk–sedang (dipantau harian di ruang tanam)",
+        "humidity": "Kelembapan terjaga dengan sirkulasi udara silang yang baik",
+        "lighting": "Cahaya matahari tersaring melalui atap UV & naungan paranet",
+        "growingEnvironment": "Saluran Hidroponik NFT Tertutup dalam Greenhouse",
+        "generalCharacteristics": "Tanaman daun siklus cepat dengan kebutuhan air dan nutrisi teratur"
+      },
+      "additionalInfo": "Informasi ini bersifat pengenalan profil tanaman yang dibudidayakan di Plantera House dan bukan penawaran penjualan.",
+      "order": 1
+    },
+    {
+      "id": 2,
+      "slug": "sweet-basil-herbal",
+      "published": true,
+      "name": "Sweet Basil & Herbal Aromatik",
+      "scientificName": "Ocimum basilicum",
+      "shortDescription": "Tanaman herbal aromatik berdaun lebar dan harum yang tumbuh optimal di zona budidaya hidroponik Plantera House.",
+      "mainPhoto": "images/plant-basil.jpg",
+      "additionalPhotos": [
+        { "src": "images/plant-basil.jpg", "caption": "Daun Sweet Basil dan herbal segar di jalur hidroponik" },
+        { "src": "images/hydroponic-system.jpg", "caption": "Suasana ruang budidaya tanaman Plantera House" }
+      ],
+      "description": "Sweet Basil bersama tanaman herbal pendamping merupakan komoditas aromatik yang dibudidayakan di Plantera House. Lingkungan greenhouse yang bersih menjadikan helaian daun tumbuh utuh, beraroma kuat, serta bebas dari kotoran tanah maupun gigitan serangga.",
+      "growingInformation": "Sistem / Metode Budidaya: Hidroponik sirkulasi tertutup.\nMedia Tanam: Rockwool / media tanam porus bersih.\nKebutuhan Lingkungan: Paparan cahaya merata dan aliran nutrisi seimbang.\nKarakteristik Pertumbuhan: Tumbuh merimbun dengan percabangan aktif ketika dilakukan pemangkasan pucuk secara berkala.\nCatatan Perawatan: Pemangkasan bunga awal agar energi tanaman tetap terfokus pada pertumbuhan daun aromatik.",
+      "environmentalRequirements": {
+        "temperature": "Suhu ruang hangat–sedang yang stabil",
+        "humidity": "Kelembapan sedang dengan aliran udara baik di sekitar daun",
+        "lighting": "Cahaya terang merata dari atap greenhouse UV",
+        "growingEnvironment": "Zona Budidaya Hidroponik Terkendali",
+        "generalCharacteristics": "Tanaman herbal aromatik dengan percabangan daun lebat"
+      },
+      "additionalInfo": "",
+      "order": 2
+    },
+    {
+      "id": 3,
+      "slug": "sayuran-daun-hidroponik-terpadu",
+      "published": true,
+      "name": "Sayuran Daun Hidroponik (Zona Produksi)",
+      "scientificName": "Brassica rapa & Lactuca spp.",
+      "shortDescription": "Beragam komoditas sayuran daun hijau yang dibudidayakan secara bertahap dan terukur pada meja tanam NFT Plantera House.",
+      "mainPhoto": "images/hydroponic-system.jpg",
+      "additionalPhotos": [
+        { "src": "images/hydroponic-system.jpg", "caption": "Barisan saluran hidroponik dengan tanaman sayuran daun" },
+        { "src": "images/plant-lettuce.jpg", "caption": "Detail pertumbuhan tanaman daun di meja tanam" }
+      ],
+      "description": "Zona produksi sayuran daun di Plantera House mengelola penanaman bergilir agar proses penyemaian, pindah tanam, pemeliharaan, hingga pemanenan berjalan berkesinambungan dalam kondisi lingkungan greenhouse yang terkendali.",
+      "growingInformation": "Sistem / Metode Budidaya: Hidroponik NFT bertahap (rotasi zona semai dan pembesaran).\nMedia Tanam: Rockwool steril.\nKebutuhan Lingkungan: Suplai larutan nutrisi terjaga dan ventilasi ruang optimal.\nKarakteristik Pertumbuhan: Kanopi daun tumbuh seragam di atas saluran gully putih.\nCatatan Perawatan: Penjadwalan pembersihan gully pasca panen dan pemantauan kestabilan aliran air.",
+      "environmentalRequirements": {
+        "temperature": "Suhu operasional greenhouse terpantau harian",
+        "humidity": "Kelembapan seimbang dengan ventilasi atap",
+        "lighting": "Cahaya merata sepanjang zona meja tanam",
+        "growingEnvironment": "Meja Tanam NFT Sirkulasi Tertutup",
+        "generalCharacteristics": "Budidaya terstruktur dengan siklus rotasi teratur"
+      },
+      "additionalInfo": "Seluruh tanaman dipantau kebersihan dan kondisi tumbuhnya tanpa penggunaan tanah terbuka.",
+      "order": 3
+    }
+  ]
+}

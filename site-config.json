@@ -1,0 +1,178 @@
+{
+  "_comment": "PLANTERA HOUSE — Site Configuration. Dapat diedit langsung melalui file JSON atau melalui Panel Admin CMS di website.",
+  "business": {
+    "name": "Plantera House",
+    "tagline": "Modern Greenhouse. Innovative Agriculture.",
+    "shortDescription": "Plantera House berfokus pada pengembangan greenhouse modern, inovasi rekayasa lingkungan tumbuh, dan budidaya tanaman berkualitas.",
+    "established": "2022",
+    "location": "Jawa Barat, Indonesia",
+    "whatsappNumber": "",
+    "whatsappLink": "",
+    "email": "",
+    "instagramUrl": "",
+    "tiktokUrl": "",
+    "officialWebsite": "",
+    "publicAddress": "",
+    "phoneRequired": false,
+    "formEndpoint": "",
+    "copyrightYear": "2026"
+  },
+  "hero": {
+    "eyebrow": "Modern Greenhouse · Innovation · Agriculture",
+    "title": "Plantera House —",
+    "highlight": "Growing the Future",
+    "titleSuffix": "Through Greenhouse Innovation",
+    "description": "Greenhouse modern tempat pertanian berpadu dengan inovasi. Temukan bagaimana Plantera House memadukan lingkungan tumbuh terkendali dengan rekonstruksi inovatif untuk membudidayakan tanaman berkualitas.",
+    "image": "images/hero-greenhouse.jpg",
+    "primaryCtaLabel": "Explore Our Greenhouse",
+    "secondaryCtaLabel": "Discover Our Innovation"
+  },
+  "welcome": {
+    "title": "Welcome to Plantera House",
+    "description": "Plantera House adalah greenhouse modern yang memadukan praktik pertanian, lingkungan tumbuh terkendali, dan inovasi teknis. Kami berfokus pada pengembangan dan penyempurnaan fasilitas greenhouse melalui rekonstruksi terencana serta sistem budidaya yang terukur.",
+    "image": "images/hydroponic-system.jpg",
+    "features": [
+      {
+        "icon": "🌿",
+        "title": "Modern Greenhouse",
+        "description": "Lingkungan budidaya terstruktur yang dirancang untuk menjaga kestabilan pertumbuhan tanaman."
+      },
+      {
+        "icon": "💡",
+        "title": "Innovation-Driven",
+        "description": "Rekonstruksi dan pengembangan fasilitas yang didorong oleh solusi praktis dan perbaikan berkelanjutan."
+      },
+      {
+        "icon": "🌱",
+        "title": "Quality Cultivation",
+        "description": "Tanaman dibudidayakan secara terawat di dalam sistem hidroponik dan ruang tumbuh yang terpantau."
+      }
+    ]
+  },
+  "about": {
+    "status": "PUBLISHED",
+    "introTitle": "About Plantera House",
+    "introText": "Kenali Plantera House lebih dekat—mulai dari latar belakang, fokus kegiatan, hingga arah pengembangan greenhouse dan budidaya tanaman.",
+    "mainPhoto": "images/hero-greenhouse.jpg",
+    "storyTitle": "Our Story",
+    "backgroundStory": "Plantera House berawal dari gagasan untuk menghadirkan ruang budidaya tanaman yang lebih teratur, bersih, dan adaptif terhadap perubahan cuaca. Sejak tahun 2022, Plantera House menjalankan kegiatan yang berfokus pada budidaya tanaman hortikultura berbasis lingkungan terkendali dan pengujian sistem tanam hidroponik.\n\nDalam perkembangannya, Plantera House melakukan pembenahan menyeluruh pada infrastruktur serta tata kelola ruang tanam. Salah satu bagian pengembangan tersebut adalah proyek rekonstruksi struktur atap, sistem ventilasi, dan jalur irigasi greenhouse guna mengatasi suhu berlebih serta meningkatkan efisiensi sirkulasi air.\n\nSaat ini, Plantera House berfokus pada optimalisasi budidaya tanaman di dalam greenhouse modern dan terus mengembangkan pendekatan inovasi teknis untuk mendukung ketahanan dan kualitas hasil tanam secara berkelanjutan.",
+    "storyMeta": {
+      "yearEstablished": "2022",
+      "location": "Jawa Barat, Indonesia",
+      "founders": "Tim Pengembang Plantera House"
+    },
+    "storyPhotos": [
+      { "src": "images/innovation-before.jpg", "caption": "Dokumentasi kondisi awal greenhouse sebelum rekonstruksi" },
+      { "src": "images/innovation-after.jpg", "caption": "Perkembangan struktur greenhouse pasca rekonstruksi" },
+      { "src": "images/hydroponic-system.jpg", "caption": "Kondisi ruang budidaya Plantera House saat ini" }
+    ],
+    "profileTitle": "Who We Are",
+    "whoWeAre": "Unit usaha dan pusat budidaya hortikultura berbasis greenhouse modern yang berorientasi pada inovasi.",
+    "whatWeDo": "Membudidayakan tanaman sayuran daun dan herbal serta mengembangkan sistem pendukung greenhouse.",
+    "mainFocus": "Pengelolaan lingkungan tumbuh terkendali, hidroponik, dan rekonstruksi fasilitas greenhouse.",
+    "mainApproach": "Pendekatan terukur melalui evaluasi masalah di lapangan, rekayasa struktur, dan pemantauan lingkungan.",
+    "scopeOfActivity": "Budidaya tanaman di greenhouse, pengelolaan sistem hidroponik, dan dokumentasi inovasi pengembangan fasilitas.",
+    "profileParagraph": "Plantera House adalah unit budidaya pertanian modern yang bergerak di bidang pengembangan greenhouse dan produksi tanaman hortikultura. Kegiatan utama kami meliputi budidaya tanaman berbasis sistem hidroponik serta penyempurnaan sarana prasarana greenhouse, dengan fokus pada kualitas lingkungan tumbuh dan efisiensi sumber daya. Dalam menjalankan kegiatan tersebut, kami menerapkan pendekatan teknis bertahap yang berbasis pada kebutuhan nyata tanaman dan kondisi operasional di lapangan.",
+    "visionTitle": "Our Vision",
+    "vision": "Menjadi fasilitas greenhouse modern yang rujukan dalam budidaya tanaman berkualitas melalui integrasi rekayasa lingkungan tumbuh dan inovasi pertanian berkelanjutan.",
+    "missionTitle": "Our Mission",
+    "missionList": [
+      "Menyelenggarakan budidaya tanaman hortikultura di dalam lingkungan greenhouse yang bersih, terpantau, dan terstruktur.",
+      "Mengembangkan dan merekonstruksi sistem pendukung greenhouse untuk meningkatkan efisiensi air, nutrisi, dan sirkulasi udara.",
+      "Mendokumentasikan setiap inovasi teknis secara transparan sebagai dasar perbaikan operasional yang berkelanjutan.",
+      "Membangun komunikasi terbuka dan kolaborasi yang kredibel dengan mitra, komunitas, serta pihak yang tertarik pada pertanian modern."
+    ]
+  },
+  "milestones": [
+    {
+      "id": 1,
+      "phase": "Establishment",
+      "year": "2022",
+      "title": "Pendirian & Pemulaian Kegiatan",
+      "description": "Inisiasi Plantera House dan pembangunan unit greenhouse tahap awal untuk uji coba budidaya tanaman hortikultura.",
+      "isPlan": false,
+      "photo": "images/innovation-before.jpg"
+    },
+    {
+      "id": 2,
+      "phase": "Greenhouse Development",
+      "year": "2023",
+      "title": "Pengembangan Sistem Tanam",
+      "description": "Penerapan instalasi hidroponik dasar, penataan meja tanam, serta pengorganisasian zona budidaya dan pengairan.",
+      "isPlan": false,
+      "photo": "images/hydroponic-system.jpg"
+    },
+    {
+      "id": 3,
+      "phase": "Reconstruction",
+      "year": "2024",
+      "title": "Rekonstruksi Struktur & Ventilasi",
+      "description": "Pembaruan rangka atap, pemasangan plastik UV dan insect net, serta penataan ulang sirkulasi udara dan saluran nutrisi.",
+      "isPlan": false,
+      "photo": "images/innovation-after.jpg"
+    },
+    {
+      "id": 4,
+      "phase": "Innovation Development",
+      "year": "2025",
+      "title": "Pengembangan Inovasi Lingkungan",
+      "description": "Integrasi panel kontrol pengairan, sistem monitoring suhu-kelembapan harian, dan optimalisasi efisiensi air tertutup.",
+      "isPlan": false,
+      "photo": "images/facility-control.jpg"
+    },
+    {
+      "id": 5,
+      "phase": "Future Development",
+      "year": "2026–2027 (Rencana)",
+      "title": "Rencana Pengembangan Lanjutan",
+      "description": "Rencana perluasan zona tanaman varietas baru serta penyempurnaan pencatatan data iklim mikro secara otomatis.",
+      "isPlan": true,
+      "photo": "images/hero-greenhouse.jpg"
+    }
+  ],
+  "nav": {
+    "items": [
+      { "label": "Home", "path": "/" },
+      { "label": "About Us", "path": "/about-us" },
+      { "label": "Our Greenhouse", "path": "/our-greenhouse" },
+      { "label": "Our Innovation", "path": "/our-innovation" },
+      { "label": "Our Plants", "path": "/our-plants" },
+      { "label": "Contact Us", "path": "/contact-us" }
+    ]
+  },
+  "highlights": [
+    {
+      "id": 1,
+      "icon": "🌿",
+      "title": "Modern Greenhouse",
+      "description": "Struktur greenhouse yang dirancang rapi dengan pelindung UV dan jaring anti-serangga untuk menjaga kebersihan area tanam."
+    },
+    {
+      "id": 2,
+      "icon": "🌡️",
+      "title": "Controlled Growing Environment",
+      "description": "Sirkulasi udara, pencahayaan, dan kelembapan dikelola melalui kombinasi ventilasi alami dan kontrol lingkungan."
+    },
+    {
+      "id": 3,
+      "icon": "🔧",
+      "title": "Innovative Reconstruction",
+      "description": "Pembaruan infrastruktur greenhouse dilakukan berdasarkan evaluasi kendala nyata guna meningkatkan fungsi ruang budidaya."
+    },
+    {
+      "id": 4,
+      "icon": "🤖",
+      "title": "Smart Agriculture Approach",
+      "description": "Pengelolaan pengairan, nutrisi, dan pemantauan kondisi ruang tanam dijalankan secara terstruktur dan terukur."
+    },
+    {
+      "id": 5,
+      "icon": "🌱",
+      "title": "Quality Plant Cultivation",
+      "description": "Setiap tanaman dirawat dalam sistem hidroponik yang bersih untuk mendukung pertumbuhan yang sehat dan seragam."
+    }
+  ],
+  "footer": {
+    "description": "Plantera House berfokus pada pengelolaan greenhouse modern dan budidaya tanaman terkendali, dengan kegiatan yang mencakup pengembangan greenhouse, inovasi, dan budidaya tanaman berdasarkan informasi resmi perusahaan."
+  }
+}
