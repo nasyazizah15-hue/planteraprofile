@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Plantera House — Modern Greenhouse & Innovative Agriculture. Company profile, greenhouse reconstruction innovations, facilities, and cultivated plants." />
+  <title>Plantera House — Modern Greenhouse &amp; Innovation</title>
+  <script>
+    if (location.protocol !== 'file:') {
+      document.write('<base href="/">');
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     STICKY HEADER & NAVIGATION (2)
+============================================================ -->
+<header class="site-header" id="siteHeader" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo" onclick="navigate('/')" aria-label="Plantera House — Home" role="link" tabindex="0" onkeypress="if(event.key==='Enter')navigate('/')">
+        <div class="logo-icon" aria-hidden="true">🌿</div>
+        <span class="logo-text">Plantera<span> House</span></span>
+      </div>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <span class="nav-link" data-route="/" onclick="navigate('/')" tabindex="0" role="link" onkeypress="if(event.key==='Enter')navigate('/')">Home</span>
+        <span class="nav-link" data-route="/about-us" onclick="navigate('/about-us')" tabindex="0" role="link" onkeypress="if(event.key==='Enter')navigate('/about-us')">About Us</span>
+        <span class="nav-link" data-route="/our-greenhouse" onclick="navigate('/our-greenhouse')" tabindex="0" role="link" onkeypress="if(event.key==='Enter')navigate('/our-greenhouse')">Our Greenhouse</span>
+        <span class="nav-link" data-route="/our-innovation" onclick="navigate('/our-innovation')" tabindex="0" role="link" onkeypress="if(event.key==='Enter')navigate('/our-innovation')">Our Innovation</span>
+        <span class="nav-link" data-route="/our-plants" onclick="navigate('/our-plants')" tabindex="0" role="link" onkeypress="if(event.key==='Enter')navigate('/our-plants')">Our Plants</span>
+        <span class="nav-link" data-route="/contact-us" onclick="navigate('/contact-us')" tabindex="0" role="link" onkeypress="if(event.key==='Enter')navigate('/contact-us')">Contact Us</span>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cms-pill" onclick="navigate('/admin')" title="Buka Panel Pengisian & Edit Manual Konten">⚙️ Kelola Konten</button>
+        <button class="btn btn-primary btn-sm" onclick="navigate('/contact-us')">Contact Us</button>
+        <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Navigasi Mobile">
+  <span class="nav-link" data-route="/" onclick="navigate('/');closeMobileNav()">Home</span>
+  <span class="nav-link" data-route="/about-us" onclick="navigate('/about-us');closeMobileNav()">About Us</span>
+  <span class="nav-link" data-route="/our-greenhouse" onclick="navigate('/our-greenhouse');closeMobileNav()">Our Greenhouse</span>
+  <span class="nav-link" data-route="/our-innovation" onclick="navigate('/our-innovation');closeMobileNav()">Our Innovation</span>
+  <span class="nav-link" data-route="/our-plants" onclick="navigate('/our-plants');closeMobileNav()">Our Plants</span>
+  <span class="nav-link" data-route="/contact-us" onclick="navigate('/contact-us');closeMobileNav()">Contact Us</span>
+  <button class="btn btn-primary nav-cta" onclick="navigate('/contact-us');closeMobileNav()">Contact Us</button>
+  <button class="btn btn-ghost nav-cta" onclick="navigate('/admin');closeMobileNav()">⚙️ Kelola Konten (CMS Manual)</button>
+</nav>
+
+<!-- ============================================================
+     PAGE: HOME (/)
+============================================================ -->
+<main>
+<div class="page page-content" id="page-home">
+
+  <!-- 3.1 HERO -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <img src="images/hero-greenhouse.jpg" alt="Greenhouse Plantera House" class="hero-img-bg" id="heroImgBg" />
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-eyebrow">
+            <span>🌿</span> <span id="hero-eyebrow-text">Modern Greenhouse · Innovation · Agriculture</span>
+          </div>
+          <h1 class="hero-title" id="hero-heading">
+            Plantera House — <span class="highlight">Growing the Future</span> Through Greenhouse Innovation
+          </h1>
+          <p class="hero-desc" id="hero-desc">
+            Greenhouse modern tempat pertanian berpadu dengan inovasi. Temukan bagaimana Plantera House memadukan lingkungan tumbuh terkendali dengan rekonstruksi inovatif untuk membudidayakan tanaman berkualitas.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-white btn-lg" onclick="navigate('/our-greenhouse')">🏡 Explore Our Greenhouse</button>
+            <button class="btn btn-outline-white btn-lg" onclick="navigate('/our-innovation')">💡 Discover Our Innovation</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-img-box" onclick="openGalleryLightbox([{src:document.getElementById('heroBoxImg').src,caption:'Greenhouse Plantera House'}],0)">
+            <img src="images/hero-greenhouse.jpg" alt="Greenhouse Plantera House" id="heroBoxImg" />
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><div class="hero-stat-val">🌿</div><div class="hero-stat-lbl">Modern Greenhouse</div></div>
+            <div class="hero-stat"><div class="hero-stat-val">💡</div><div class="hero-stat-lbl">Innovative Systems</div></div>
+            <div class="hero-stat"><div class="hero-stat-val">🌱</div><div class="hero-stat-lbl">Quality Plants</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.2 WELCOME -->
+  <section class="section reveal" aria-labelledby="welcome-heading">
+    <div class="container">
+      <div class="split-grid">
+        <div class="media-frame" onclick="openGalleryLightbox([{src:document.getElementById('welcome-img').src,caption:'Area Budidaya Hidroponik Plantera House'}],0)">
+          <img src="images/hydroponic-system.jpg" alt="Area Budidaya Plantera House" id="welcome-img" />
+        </div>
+        <div>
+          <span class="section-label">Welcome</span>
+          <h2 class="section-title" id="welcome-heading">Welcome to Plantera House</h2>
+          <p class="section-desc" id="welcome-desc" style="margin-bottom:20px;"></p>
+          <div class="feature-list" id="welcome-features"></div>
+          <button class="btn btn-primary" onclick="navigate('/about-us')">About Plantera House →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.3 GREENHOUSE HIGHLIGHT -->
+  <section class="section section--alt reveal" aria-labelledby="gh-highlight-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Our Greenhouse</span>
+        <h2 class="section-title" id="gh-highlight-heading">Controlled Growing Environment</h2>
+        <p class="section-desc">Gambaran lingkungan fisik greenhouse, fasilitas pendukung, dan karakteristik sistem budidaya di Plantera House.</p>
+      </div>
+      <div class="split-grid">
+        <div class="media-frame" onclick="openGalleryLightbox([{src:document.getElementById('home-gh-img').src,caption:'Fasilitas Greenhouse Plantera House'}],0)">
+          <img src="images/hero-greenhouse.jpg" alt="Greenhouse Plantera House" id="home-gh-img" />
+        </div>
+        <div>
+          <p id="greenhouse-overview-desc" style="font-size:1rem;color:var(--clr-text-muted);margin-bottom:20px;line-height:1.75;"></p>
+          <div class="char-list" id="home-char-list"></div>
+          <button class="btn btn-primary" style="margin-top:20px;" onclick="navigate('/our-greenhouse')">Explore Our Greenhouse →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.4 INNOVATION HIGHLIGHT -->
+  <section class="section reveal" aria-labelledby="inn-highlight-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Our Innovation</span>
+        <h2 class="section-title" id="inn-highlight-heading">Innovations Driving Our Greenhouse Forward</h2>
+        <p class="section-desc">Inovasi pilihan yang diterapkan dalam proses rekonstruksi dan pengembangan greenhouse Plantera House.</p>
+      </div>
+      <div class="grid grid-3" id="home-innovations-grid"></div>
+      <div class="text-center" style="margin-top:36px;">
+        <button class="btn btn-secondary" onclick="navigate('/our-innovation')">Explore All Innovations →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.5 PLANTS HIGHLIGHT -->
+  <section class="section section--alt reveal" aria-labelledby="plants-highlight-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Our Plants</span>
+        <h2 class="section-title" id="plants-highlight-heading">Plants Cultivated at Plantera House</h2>
+        <p class="section-desc">Kenali tanaman yang dibudidayakan di dalam lingkungan greenhouse terkendali Plantera House.</p>
+      </div>
+      <div class="grid grid-3" id="home-plants-grid"></div>
+      <div class="text-center" style="margin-top:36px;">
+        <button class="btn btn-secondary" onclick="navigate('/our-plants')">View All Plants →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.6 WHY PLANTERA HOUSE -->
+  <section class="section reveal" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Why Plantera House</span>
+        <h2 class="section-title" id="why-heading">Fokus &amp; Pendekatan Kami</h2>
+        <p class="section-desc">Pilar utama yang menjadi perhatian Plantera House dalam mengelola greenhouse dan budidaya tanaman.</p>
+      </div>
+      <div class="highlights-grid" id="highlights-grid"></div>
+    </div>
+  </section>
+
+  <!-- 3.7 CONTACT CTA -->
+  <section class="cta-section" aria-labelledby="cta-heading">
+    <div class="container">
+      <span class="section-label" style="background:rgba(255,255,255,.15);color:#fff;">Get In Touch</span>
+      <h2 class="section-title" id="cta-heading" style="margin-top:10px;">Interested in Plantera House?</h2>
+      <p class="section-desc">Ingin mengetahui lebih lanjut mengenai profil perusahaan, rekonstruksi greenhouse, atau tanaman yang kami budidayakan? Hubungi kami secara langsung.</p>
+      <div class="cta-actions">
+        <button class="btn btn-white btn-lg" onclick="navigate('/contact-us')">Contact Us</button>
+        <a id="home-whatsapp-btn" href="#" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: ABOUT US (/about-us) — C1-C6
+============================================================ -->
+<div class="page page-content" id="page-about-us">
+  <section class="page-hero">
+    <img src="images/hero-greenhouse.jpg" alt="" class="page-hero-bg" />
+    <div class="container page-hero-inner">
+      <span class="page-hero-label">About Us</span>
+      <h1 class="page-hero-title" id="about-intro-title">About Plantera House</h1>
+      <p class="page-hero-desc" id="about-intro-text">Kenali Plantera House lebih dekat—mulai dari latar belakang, fokus kegiatan, hingga arah pengembangan greenhouse dan budidaya tanaman.</p>
+    </div>
+  </section>
+
+  <!-- C2. Our Story -->
+  <section class="section reveal" aria-labelledby="story-heading">
+    <div class="container">
+      <span class="section-label">Background Story</span>
+      <h2 class="section-title" id="story-heading">Our Story</h2>
+      <div class="story-layout">
+        <div>
+          <div class="story-narrative" id="about-background-story"></div>
+          <div class="meta-pills" id="about-story-meta"></div>
+        </div>
+        <div>
+          <div class="media-frame" onclick="openGalleryLightbox([{src:document.getElementById('about-main-photo').src,caption:'Plantera House'}],0)">
+            <img src="images/hero-greenhouse.jpg" alt="Plantera House" id="about-main-photo" />
+          </div>
+          <div class="gallery-grid" id="about-story-photos" style="grid-template-columns:repeat(auto-fill,minmax(130px,1fr));margin-top:14px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C3. Company Profile -->
+  <section class="section section--alt reveal" aria-labelledby="profile-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Company Profile</span>
+        <h2 class="section-title" id="profile-heading">Who We Are</h2>
+      </div>
+      <div class="profile-grid" id="profile-grid"></div>
+      <div class="profile-paragraph-box" id="about-profile-paragraph"></div>
+    </div>
+  </section>
+
+  <!-- C4 & C5. Vision & Mission -->
+  <section class="section reveal" aria-labelledby="vm-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Arah Perusahaan</span>
+        <h2 class="section-title" id="vm-heading">Vision &amp; Mission</h2>
+      </div>
+      <div class="vision-mission-grid">
+        <div class="vm-card vision">
+          <div class="vm-icon" aria-hidden="true">🔭</div>
+          <h3 id="vision-title">Our Vision</h3>
+          <p id="about-vision"></p>
+        </div>
+        <div class="vm-card mission">
+          <div class="vm-icon" aria-hidden="true">🎯</div>
+          <h3 id="mission-title">Our Mission</h3>
+          <div class="mission-list" id="about-mission-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C6. Milestones -->
+  <section class="section section--alt reveal" aria-labelledby="milestones-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Milestones</span>
+        <h2 class="section-title" id="milestones-heading">Our Journey</h2>
+        <p class="section-desc">Tahapan perjalanan pengembangan Plantera House. Tahap mendatang ditandai secara jelas sebagai <strong>RENCANA</strong>.</p>
+      </div>
+      <div class="timeline" id="milestones-timeline"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: OUR GREENHOUSE (/our-greenhouse) — D1-D4
+============================================================ -->
+<div class="page page-content" id="page-our-greenhouse">
+  <section class="page-hero">
+    <img src="images/hydroponic-system.jpg" alt="" class="page-hero-bg" />
+    <div class="container page-hero-inner">
+      <span class="page-hero-label">Physical Facility &amp; Systems</span>
+      <h1 class="page-hero-title" id="gh-page-title">Our Greenhouse</h1>
+      <p class="page-hero-desc" id="gh-page-intro">Greenhouse Plantera House menjadi lingkungan untuk kegiatan budidaya tanaman dan pengembangan sistem pendukungnya.</p>
+    </div>
+  </section>
+
+  <!-- D1. Overview -->
+  <section class="section reveal" aria-labelledby="gh-overview-heading">
+    <div class="container">
+      <div class="split-grid" style="align-items:start;">
+        <div>
+          <div class="media-frame" onclick="openGalleryLightbox([{src:document.getElementById('gh-main-img').src,caption:'Greenhouse Plantera House'}],0)">
+            <img src="images/hero-greenhouse.jpg" alt="Greenhouse Plantera House" id="gh-main-img" />
+          </div>
+          <div class="gallery-grid" id="gh-overview-gallery" style="grid-template-columns:repeat(auto-fill,minmax(140px,1fr));margin-top:14px;"></div>
+        </div>
+        <div>
+          <span class="section-label">Greenhouse Overview</span>
+          <h2 class="section-title" id="gh-overview-heading">Gambaran Umum Greenhouse</h2>
+          <p id="gh-overview-desc" style="color:var(--clr-text-muted);line-height:1.75;"></p>
+          <div class="info-kv-grid" id="gh-kv-grid"></div>
+          <h3 style="font-size:1rem;color:var(--clr-primary-dark);margin-top:16px;">Karakteristik Utama</h3>
+          <div class="char-list" id="gh-char-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- D2. Facilities -->
+  <section class="section section--alt reveal" aria-labelledby="facilities-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Facilities</span>
+        <h2 class="section-title" id="facilities-heading">Greenhouse Facilities</h2>
+        <p class="section-desc">Setiap fasilitas memiliki fungsi yang mendukung kegiatan di dalam greenhouse. Pilih fasilitas untuk melihat penjelasan lebih lanjut.</p>
+      </div>
+      <div class="grid grid-3" id="facilities-grid"></div>
+    </div>
+  </section>
+
+  <!-- D3. Hydroponic System -->
+  <section class="section reveal" aria-labelledby="hydro-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Cultivation System</span>
+        <h2 class="section-title" id="hydro-heading">Hydroponic System</h2>
+        <p class="section-desc">Penjelasan sistem hidroponik yang digunakan untuk mendukung budidaya tanaman di Plantera House.</p>
+      </div>
+      <div class="split-grid" style="align-items:start;">
+        <div>
+          <p id="hydro-overview" style="color:var(--clr-text-muted);line-height:1.8;margin-bottom:16px;"></p>
+          <p id="hydro-support" style="color:var(--clr-text-muted);line-height:1.8;margin-bottom:20px;"></p>
+          <h3 style="font-size:1.05rem;color:var(--clr-primary-dark);margin-bottom:10px;">Manfaat Sistem</h3>
+          <div id="hydro-benefits" class="char-list"></div>
+        </div>
+        <div>
+          <div class="info-kv-grid" id="hydro-kv-grid" style="margin-top:0;"></div>
+          <div class="gallery-grid" id="hydro-gallery" style="grid-template-columns:1fr 1fr;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- D4. Greenhouse Conditions -->
+  <section class="section section--alt reveal" aria-labelledby="conditions-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Greenhouse Conditions</span>
+        <h2 class="section-title" id="conditions-heading">Growing Environment</h2>
+        <p class="section-desc">Kondisi lingkungan merupakan bagian penting dari pengelolaan greenhouse. Bagian ini menjelaskan parameter yang dipantau dan dikelola sesuai sistem operasional Plantera House.</p>
+      </div>
+      <div class="conditions-grid" id="conditions-grid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: OUR INNOVATION (/our-innovation) — E1, E2, E4
+============================================================ -->
+<div class="page page-content" id="page-our-innovation">
+  <section class="page-hero">
+    <img src="images/innovation-after.jpg" alt="" class="page-hero-bg" />
+    <div class="container page-hero-inner">
+      <span class="page-hero-label">Our Innovation</span>
+      <h1 class="page-hero-title">Reconstructing the Greenhouse Through Innovation</h1>
+      <p class="page-hero-desc">Pengembangan greenhouse membutuhkan pemahaman terhadap kondisi awal dan kebutuhan yang ingin diperbaiki. Bagian ini mendokumentasikan inovasi yang digunakan dalam proses rekonstruksi dan pengembangan greenhouse Plantera House.</p>
+    </div>
+  </section>
+
+  <section class="section reveal" aria-labelledby="inn-list-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Dokumentasi Inovasi</span>
+        <h2 class="section-title" id="inn-list-heading">Inovasi Rekonstruksi &amp; Pengembangan</h2>
+        <p class="section-desc">Setiap inovasi dijelaskan melalui tantangan, solusi, proses penerapan, serta manfaat atau perubahan yang dapat dibuktikan. Klik kartu untuk membaca detail lengkap.</p>
+      </div>
+      <div class="filter-bar" id="innovation-filter-bar" role="group" aria-label="Filter kategori inovasi"></div>
+      <div class="grid grid-3" id="innovations-grid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: INNOVATION DETAIL (/our-innovation/:slug) — E3
+============================================================ -->
+<div class="page page-content" id="page-innovation-detail">
+  <section class="section">
+    <div class="container">
+      <div class="innovation-detail">
+        <div class="breadcrumb" id="inn-detail-breadcrumb"></div>
+        <button class="back-btn" onclick="navigate('/our-innovation')">← Kembali ke Semua Inovasi</button>
+        <div><span class="badge" id="inn-detail-category"></span></div>
+        <h1 style="font-size:clamp(1.7rem,4vw,2.5rem);color:var(--clr-primary-dark);margin:12px 0 12px;" id="inn-detail-title"></h1>
+        <p id="inn-detail-short" style="font-size:1.05rem;color:var(--clr-text-muted);margin-bottom:28px;"></p>
+
+        <img id="inn-detail-main-img" src="" alt="" class="innovation-main-img" />
+
+        <div class="detail-section" id="inn-gallery-section">
+          <h2 class="detail-section-title">📸 Galeri Foto &amp; Dokumentasi</h2>
+          <div class="gallery-grid" id="inn-detail-gallery"></div>
+        </div>
+
+        <div class="detail-section">
+          <h2 class="detail-section-title">📋 Deskripsi Lengkap Inovasi</h2>
+          <div id="inn-detail-desc" class="rich-content"></div>
+        </div>
+
+        <div class="detail-section" id="inn-challenge-section">
+          <h2 class="detail-section-title">⚠️ The Challenge (Tantangan Awal)</h2>
+          <div class="challenge-grid" id="inn-detail-challenge"></div>
+        </div>
+
+        <div class="detail-section" id="inn-solution-section">
+          <h2 class="detail-section-title">💡 Our Innovation / Solution</h2>
+          <div class="solution-grid" id="inn-detail-solution"></div>
+        </div>
+
+        <div class="detail-section" id="inn-benefits-section">
+          <h2 class="detail-section-title">✅ Benefits &amp; Improvement</h2>
+          <div class="benefits-grid" id="inn-detail-benefits"></div>
+        </div>
+
+        <div class="detail-section" id="inn-tech-section" style="display:none;">
+          <h2 class="detail-section-title">🔧 Technical Information</h2>
+          <div style="background:var(--clr-surface);border:1px solid var(--clr-border);border-radius:var(--radius-md);overflow:hidden;">
+            <table class="tech-table" id="inn-detail-tech"></table>
+          </div>
+        </div>
+
+        <div class="detail-section" id="inn-ba-section" style="display:none;">
+          <h2 class="detail-section-title">🔄 Before &amp; After Comparison</h2>
+          <div id="inn-detail-ba"></div>
+        </div>
+
+        <div class="detail-section" id="inn-timeline-section" style="display:none;">
+          <h2 class="detail-section-title">📅 Innovation Timeline</h2>
+          <div class="inn-timeline" id="inn-detail-timeline"></div>
+        </div>
+
+        <div class="detail-section" id="inn-additional-section" style="display:none;">
+          <h2 class="detail-section-title">ℹ️ Informasi Tambahan</h2>
+          <div id="inn-detail-additional" style="color:var(--clr-text-muted);line-height:1.8;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: OUR PLANTS (/our-plants) — F1, F2
+============================================================ -->
+<div class="page page-content" id="page-our-plants">
+  <section class="page-hero">
+    <img src="images/plant-lettuce.jpg" alt="" class="page-hero-bg" />
+    <div class="container page-hero-inner">
+      <span class="page-hero-label">Our Plants</span>
+      <h1 class="page-hero-title">Plants at Plantera House</h1>
+      <p class="page-hero-desc">Halaman ini memperkenalkan tanaman yang dibudidayakan di Plantera House. Pilih tanaman untuk melihat deskripsi, karakteristik, dan informasi lingkungan tumbuh yang tersedia.</p>
+    </div>
+  </section>
+
+  <section class="section reveal" aria-labelledby="plants-list-heading">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Showcase Tanaman</span>
+        <h2 class="section-title" id="plants-list-heading">Tanaman yang Dibudidayakan</h2>
+        <p class="section-desc">Klik kartu tanaman mana saja untuk membuka halaman detail budidaya dan kebutuhan lingkungannya.</p>
+      </div>
+      <div class="grid grid-3" id="plants-grid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: PLANT DETAIL (/our-plants/:slug) — F3
+============================================================ -->
+<div class="page page-content" id="page-plant-detail">
+  <section class="section">
+    <div class="container">
+      <div class="plant-detail">
+        <div class="breadcrumb" id="plant-detail-breadcrumb"></div>
+        <button class="back-btn" onclick="navigate('/our-plants')">← Kembali ke Semua Tanaman</button>
+
+        <div class="plant-detail-grid">
+          <div class="plant-detail-img">
+            <img id="plant-detail-img" src="" alt="" />
+          </div>
+          <div>
+            <h1 style="font-size:clamp(1.6rem,4vw,2.2rem);color:var(--clr-primary-dark);margin-bottom:6px;" id="plant-detail-name"></h1>
+            <p id="plant-detail-scientific" style="font-style:italic;color:var(--clr-text-light);margin-bottom:16px;"></p>
+            <p id="plant-detail-desc" style="color:var(--clr-text-muted);line-height:1.8;margin-bottom:22px;"></p>
+            <h2 style="font-size:1.05rem;color:var(--clr-primary-dark);margin-bottom:10px;">Environmental Requirements</h2>
+            <div class="env-req-grid" id="plant-env-req-grid"></div>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h2 class="detail-section-title">🌱 Growing Information</h2>
+          <div id="plant-growing-info" style="color:var(--clr-text-muted);line-height:1.8;"></div>
+        </div>
+
+        <div class="detail-section" id="plant-gallery-section">
+          <h2 class="detail-section-title">📸 Galeri Foto Tanaman</h2>
+          <div class="gallery-grid" id="plant-detail-gallery"></div>
+        </div>
+
+        <div class="detail-section" id="plant-additional-section" style="display:none;">
+          <h2 class="detail-section-title">ℹ️ Informasi Tambahan</h2>
+          <div id="plant-detail-additional" style="color:var(--clr-text-muted);line-height:1.8;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: CONTACT US (/contact-us) — G1-G3
+============================================================ -->
+<div class="page page-content" id="page-contact-us">
+  <section class="page-hero">
+    <img src="images/hero-greenhouse.jpg" alt="" class="page-hero-bg" />
+    <div class="container page-hero-inner">
+      <span class="page-hero-label">Contact Us</span>
+      <h1 class="page-hero-title">Get in Touch with Plantera House</h1>
+      <p class="page-hero-desc">Terima kasih telah mengunjungi Plantera House. Untuk pertanyaan mengenai perusahaan, greenhouse, inovasi, maupun informasi lainnya, silakan hubungi kami melalui kanal komunikasi resmi atau kirimkan pesan melalui formulir di bawah ini.</p>
+    </div>
+  </section>
+
+  <section class="section reveal" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-layout">
+        <div>
+          <h2 class="section-title" id="contact-heading" style="margin-bottom:8px;">Kanal Komunikasi Resmi</h2>
+          <p class="section-desc" style="margin-bottom:22px;">Tautan kontak hanya aktif setelah nomor atau alamat resmi diisi dan dikonfigurasi oleh administrator.</p>
+          <div class="contact-methods" id="contact-methods-list"></div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <h2 class="form-title">Send Us a Message</h2>
+          <p class="form-subtitle">Isi formulir berikut dengan informasi yang diperlukan. Tim Plantera House dapat menghubungi Anda melalui detail kontak yang dicantumkan.</p>
+
+          <div class="notice-box" id="contact-form-integration-notice">
+            <strong>⚠ Konfigurasi Backend Diperlukan:</strong> Penerima dan layanan pengiriman formulir belum dihubungkan.
+            <button type="button" class="btn btn-xs btn-secondary" style="margin-top:8px;" onclick="openCmsTab('contact')">Konfigurasi Endpoint di CMS →</button>
+          </div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-name">Full Name <span class="req">*</span></label>
+                <input type="text" id="cf-name" name="name" class="form-control" placeholder="Nama lengkap Anda" required autocomplete="name" />
+                <span class="form-error" id="err-name">Mohon masukkan nama lengkap Anda.</span>
+              </div>
+              <div class="form-group">
+                <label for="cf-email">Email Address <span class="req">*</span></label>
+                <input type="email" id="cf-email" name="email" class="form-control" placeholder="nama@email.com" required autocomplete="email" />
+                <span class="form-error" id="err-email">Mohon masukkan alamat email yang valid.</span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-phone">Phone Number <span class="req" id="cf-phone-req" style="display:none;">*</span></label>
+                <input type="tel" id="cf-phone" name="phone" class="form-control" placeholder="+62 8xx-xxxx-xxxx" autocomplete="tel" />
+                <span class="form-error" id="err-phone">Mohon masukkan nomor telepon Anda.</span>
+              </div>
+              <div class="form-group">
+                <label for="cf-subject">Subject <span class="req">*</span></label>
+                <input type="text" id="cf-subject" name="subject" class="form-control" placeholder="Subjek pesan" required />
+                <span class="form-error" id="err-subject">Mohon masukkan subjek pesan.</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message <span class="req">*</span></label>
+              <textarea id="cf-message" name="message" class="form-control" placeholder="Tulis pesan Anda di sini…" required rows="5"></textarea>
+              <span class="form-error" id="err-message">Mohon tulis isi pesan Anda.</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" id="form-submit-btn">Send Message</button>
+          </form>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================
+     PAGE: ADMIN / MANUAL CMS (/admin) — I1-I5
+============================================================ -->
+<div class="page page-content" id="page-admin">
+  <section class="cms-shell">
+    <div class="container">
+      <div class="cms-header-bar">
+        <div>
+          <span class="section-label" style="margin-bottom:6px;">CMS &amp; Content Manager</span>
+          <h1 style="font-size:1.55rem;color:var(--clr-primary-dark);">Kelola Konten Plantera House Secara Manual</h1>
+          <p style="font-size:.86rem;color:var(--clr-text-muted);">Isi, ubah, tambah, hapus, urutkan, dan unggah foto untuk setiap halaman tanpa menyunting kode. Perubahan tersimpan otomatis di browser ini dan dapat diekspor ke file JSON.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-sm btn-secondary" onclick="navigate('/')">👁️ Lihat Website</button>
+        </div>
+      </div>
+
+      <div class="cms-tabs" id="cms-tabs-bar" role="tablist"></div>
+      <div class="cms-panel" id="cms-workspace-body"></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<!-- ============================================================
+     FOOTER (H)
+============================================================ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" onclick="navigate('/')" role="link" tabindex="0">
+          <div class="logo-icon" aria-hidden="true">🌿</div>
+          <span class="logo-text">Plantera House</span>
+        </div>
+        <p class="footer-desc" id="footer-desc"></p>
+        <div class="footer-social" id="footer-social" aria-label="Tautan media sosial"></div>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Quick Links</h3>
+        <div class="footer-links">
+          <span class="footer-link" onclick="navigate('/')">Home</span>
+          <span class="footer-link" onclick="navigate('/about-us')">About Us</span>
+          <span class="footer-link" onclick="navigate('/our-greenhouse')">Our Greenhouse</span>
+          <span class="footer-link" onclick="navigate('/our-innovation')">Our Innovation</span>
+          <span class="footer-link" onclick="navigate('/our-plants')">Our Plants</span>
+          <span class="footer-link" onclick="navigate('/contact-us')">Contact Us</span>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-col-title">Social &amp; Contact</h3>
+        <div id="footer-contact-items"></div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Plantera House. All Rights Reserved.</p>
+      <button type="button" class="btn btn-xs btn-outline-white" onclick="navigate('/admin')">⚙️ Kelola Konten (CMS Manual)</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     FACILITY DETAIL MODAL (5.2 / D2)
+============================================================ -->
+<div class="modal-overlay" id="facilityModal" role="dialog" aria-modal="true" aria-labelledby="facility-modal-title" onclick="if(event.target===this)closeFacilityModal()">
+  <div class="modal">
+    <button class="modal-close" onclick="closeFacilityModal()" aria-label="Tutup detail fasilitas">✕</button>
+    <img id="facility-modal-img" src="" alt="" class="modal-img" />
+    <div class="modal-body">
+      <div id="facility-modal-badges" style="display:flex;gap:8px;flex-wrap:wrap;"></div>
+      <h2 class="modal-title" id="facility-modal-title"></h2>
+      <div id="facility-modal-desc" class="modal-desc"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     LIGHTBOX VIEWER (6.3 / 10)
+============================================================ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Penampil foto layar penuh">
+  <div class="lightbox-counter" id="lightbox-counter"></div>
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Tutup penampil foto">✕</button>
+  <div class="lightbox-controls">
+    <button class="lightbox-btn" onclick="lightboxPrev()" aria-label="Foto sebelumnya">‹</button>
+    <button class="lightbox-btn" onclick="lightboxNext()" aria-label="Foto berikutnya">›</button>
+  </div>
+  <div class="lightbox-img-wrap">
+    <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+  </div>
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+  <div class="lightbox-zoom-btns">
+    <button class="lightbox-btn" onclick="lightboxZoom(1.2)" aria-label="Perbesar" style="font-size:1rem;">＋</button>
+    <button class="lightbox-btn" onclick="lightboxZoom(1/1.2)" aria-label="Perkecil" style="font-size:1rem;">－</button>
+    <button class="lightbox-btn" onclick="lightboxReset()" aria-label="Reset zoom" style="font-size:.85rem;">↺</button>
+  </div>
+</div>
+
+<div class="cms-toast" id="cms-toast" role="status"></div>
+
+<script src="js/defaults.js"></script>
+<script src="js/app.js"></script>
+<script src="js/cms.js"></script>
+</body>
+</html>
